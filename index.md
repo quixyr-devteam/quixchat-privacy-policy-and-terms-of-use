@@ -1,24 +1,28 @@
 # QUIX CHAT PRIVACY POLICY AND QUIX CHAT TERMS OF USE
 <br><br>
 # Quix Chat Privacy Policy
-<sub>Version PP-2026-11-22_v01 r1</sub>
+<sub>Version PP-2026-12-06_v02 r1</sub>
 
 <br>
-Effective date: November 22, 2026
+Effective date: December 6, 2026
 
-Last updated: November 22, 2026
+Last updated: December 6, 2026
 
 
 This Privacy Policy explains how Quix Chat processes personal data when you use the Quix Chat mobile application, related websites, support channels, and backend services (together, the "Services").
 
-Quix Chat is a privacy-first messaging product built around email-based sign-in, device trust, encrypted direct messaging, encrypted attachments, voice messages, short video messages (including view-once photos and videos), PDF documents in one-to-one chats, link previews, on-device message translation, optional voice and video calling, groups, subgroups, broadcast-style Station channels, ephemeral Global Chat rooms, group polls, and backend-controlled advertising surfaces outside core message threads.
+**Where you live matters.** Section 18B adds information and rights for people in the European Economic Area (EEA), the United Kingdom and Switzerland, and Section 18C for people in Brazil. Para usuários no Brasil, uma versão em português está disponível em <https://quixyr-devteam.github.io/quixchat-privacy-policy-and-terms-of-use-pt-br/>.
+
+Quix Chat is a privacy-first messaging product built around email-based sign-in, device trust, encrypted direct messaging, encrypted attachments, voice messages, short video messages (including view-once photos and videos), PDF documents in one-to-one chats, link previews, on-device message translation, optional voice and video calling, groups, subgroups, broadcast-style Station channels, ephemeral Global Chat rooms (in older versions of the app; see Section 4.3), group polls, an age check that uses the age range from your Apple or Google account, and backend-controlled advertising surfaces outside core message threads.
 
 If you have questions about this Privacy Policy, contact:
 
 - Legal entity / controller: Quixyr LLC
 - Trade name: Quix Chat / QuixChat
 - Email: support@quixyr.com
+- Privacy and data protection: privacy@quixyr.com
 - Address: 9231 53rd Ave #1A, Elmhurst, NY 11373, USA
+- EEA, United Kingdom and Switzerland: see also Section 18B
 
 ## 1. Scope
 
@@ -29,6 +33,7 @@ This Privacy Policy applies to:
 - contact discovery and pairing, including link-based contact and group joining, multi-slot contact re-pairing, and device-trust features;
 - support requests, privacy requests, and account deletion or transfer workflows;
 - optional advertising placements, if enabled;
+- the age check described in Section 15;
 - related operational, security, and compliance processing.
 
 Quix Chat previously supported phone-number-based OTP sign-in and account recovery. That functionality has been fully retired and is no longer present in the app; all accounts now register, sign in, and recover access using email.
@@ -46,9 +51,9 @@ Quix Chat is designed to reduce unnecessary data exposure:
 - device trust and recovery-key flows are used to control access to encrypted conversation data;
 - ads are configured to stay outside core message threads, including group and Station message threads;
 - runtime flags allow us to disable sensitive features or ad placements from the backend without forcing an app update;
-- accounts are registered and authenticated using email; internal identifiers such as UUIDs are used for service operations wherever possible instead of using contact or authentication details as general-purpose identifiers.
-
-Quix Chat is not currently launched for the European Economic Area ("EEA"). We are preparing EEA launch separately so that GDPR-specific documentation, regional governance, transfer controls, vendor terms, and compliance operations are complete before rollout.
+- accounts are registered and authenticated using email; internal identifiers such as UUIDs are used for service operations wherever possible instead of using contact or authentication details as general-purpose identifiers;
+- our main database and file storage are hosted in the European Union, in Frankfurt, Germany;
+- the age range the app receives from Apple or Google stays on your phone and is not sent to our servers (Section 15).
 
 ## 3. Information We Collect
 
@@ -82,7 +87,8 @@ We may collect:
 - notification events, push-token registration state, push-platform details, and badge-count state;
 - voice/video call metadata needed to establish and manage calling sessions;
 - contact re-pairing history and link-based join/invite metadata, such as code expiry and usage limits;
-- security logs, fraud-prevention logs, abuse-prevention logs, operational telemetry, and error diagnostics.
+- security logs, fraud-prevention logs, abuse-prevention logs, operational telemetry, and error diagnostics;
+- your IP address, which every connection to our servers carries, and the version and platform of the app you use.
 
 ### 3.3 Information from your device
 
@@ -93,9 +99,14 @@ Depending on your permissions and feature use, Quix Chat may access:
 - photo library or file-picker access for attachments and avatars. When you attach a PDF, you pick a single file through your device's built-in file picker; Quix Chat receives only the file you select and does not browse or access your other files or device storage;
 - contact access if you choose to sync or use contact-based features;
 - notification permissions;
-- approximate location inferred from IP or regional routing where needed for compliance, fraud prevention, or service routing.
+- approximate location derived from your IP address, as described below.
 
-Quix Chat asks for device permissions through the operating system. If you deny a permission, related features may not work.
+Quix Chat asks for device permissions through the operating system. If you deny a permission, related features may not work. Quix Chat does not ask for, or use, your phone's precise location (GPS).
+
+**Approximate location from your IP address.**
+
+- When the app loads its settings from our servers (when it starts, and from time to time), our server asks IPinfo (ipinfo.io) for the approximate location of the IP address the request came from: country, region and city. If that service cannot be reached, we use the region set on your phone instead. We use this to show announcements and notices meant for your region, to apply the privacy and advertising rules of the place you are in (for example, which privacy choices the app offers you, and that no ads are shown in Brazil for now), and to help us investigate abuse. Our server sends the country and region back to the app, which keeps them on your phone with its other settings; the city is used only on our server, to target announcements. Our server logs record the country and region together with your account ID and app version, but not the city; server logs are kept for about 7 days.
+- App versions released before December 2026 also ask ipwho.is for the country and region of your IP address, to decide which privacy choices apply to you. The result is kept on the phone. Updating the app stops this: newer versions use the country and region our server sends instead.
 
 ### 3.4 Information from others
 
@@ -104,7 +115,9 @@ We may receive information about you from:
 - users who add or label you as a contact;
 - users who invite you to conversations, groups, Stations, or calls;
 - other users who report abuse, spam, or policy violations;
-- app stores, device platforms, and infrastructure providers that return diagnostic or operational information.
+- app stores, device platforms, and infrastructure providers that return diagnostic or operational information;
+- Apple or Google, which can tell the app the age range of the account signed in to the App Store or Google Play on your phone (Section 15);
+- IP-location services, which tell us the approximate location of an IP address (Section 3.3).
 
 ## 4. Encryption and Server Storage
 
@@ -129,6 +142,8 @@ Group chats, subgroups, and Station channels (including video posts and any atta
 **Video posts.** Members who may post in a group or subgroup, and a Station's team, can post short videos (up to 21 seconds, prepared on the sender's device at up to 720p). Daily limits apply and are shown in the app before a video is picked. We store the encrypted video, a small encrypted preview image, and the metadata needed to deliver them, such as length, file size and timestamps. A video post becomes unavailable 7 days after it is sent, and the encrypted files are then deleted from our servers by an automated cleanup job. Members' devices download a video only when someone taps to play it, and keep a copy on the device so that watching it again does not download it again; that copy is removed when the video expires or when you sign out.
 
 ### 4.3 Global Chat Rooms
+
+**Global Chat is being retired.** It is not available in the current version of the app. People who still use an older version may be able to use it until they update; for them, the rest of this section and Sections 7.6 and 7.7 still apply.
 
 Global Chat rooms are public or semi-public, channel-style spaces. Messages and nicknames sent in Global Chat rooms are relayed in real time and are not encrypted and are not stored on our servers; we do not retain a server-side copy of Global Chat message content. A local copy may remain on your own device for a limited period after a conversation thread ends, for your convenience. Because Global Chat content is not persisted server-side, some safety and moderation tools available elsewhere in the Services work differently for Global Chat; see Section 7.7.
 
@@ -220,9 +235,11 @@ Quix Chat supports voice and video calling. To make calls work, we process call-
 - acceptance, decline, missed-call, join, leave, and end events;
 - technical session credentials and connection state.
 
-Media transport for calling is handled through our real-time communications vendor. Call content is not used by Quix Chat for advertising.
+Media transport for calling is handled by our real-time communications provider, Agora (Section 10A). Agora's network may carry a call through servers in other countries, especially when the people on the call are far apart. Call content is not used by Quix Chat for advertising.
 
 ## 6. Ads and Monetization
+
+**Ads are switched off at the moment.** At the date of this policy, Quix Chat shows no ads to anyone. The app still asks for your choices now, so that they are in place before any ads are shown: each time it starts, it asks Google's consent tool whether a consent message is needed where you are and shows it if so, and on iPhone it asks once for Apple's permission to track (App Tracking Transparency), which you can change at any time in your iPhone's Settings. If we switch ads on, the rest of this section applies.
 
 Quix Chat may use advertising, but only in selected placements configured from the backend. As currently designed, Quix Chat does not place ads inside the message stream of conversation in direct and group chat.
 
@@ -247,6 +264,10 @@ Advertising is governed by:
 If advertising is disabled globally in the backend, no individual placement should load even if a placement-specific switch remains enabled.
 
 Depending on your region, device platform, and consent choices, Quix Chat may request or honor advertising preferences, including whether ads may be personalized.
+
+**Consent.** Where the law requires consent for ads, for example in the EEA, the United Kingdom, Switzerland and Brazil, we will ask for it before any ads are shown, and you will be able to change your choice at any time in the app's settings. In the EEA, the United Kingdom and Switzerland the app asks through Google's consent form. Google's form has no version for Brazil, so the app shows no ads in Brazil until it can ask you itself.
+
+**No ads for minors.** If Apple or Google tells the app that you are under 18, the app shows you no ads at all (Section 15).
 
 We do not use the content of your messages, calls, voice messages, or attachments in direct chats or group chats to personalize advertising.
 
@@ -312,7 +333,7 @@ Quix Chat may process moderation-related data when users block other users, repo
 - immutable report-time snapshots of relevant account, contact, or group metadata;
 - moderation event logs, reviewer actions, and enforcement history.
 
-We aim to review objectionable-content reports promptly and, where required by platform policy or law, act within applicable response windows. In appropriate cases, Quix Chat may remove content, restrict a group, suspend an account, or terminate an account without prior notice.
+We aim to review objectionable-content reports promptly and, where required by platform policy or law, act within applicable response windows. In appropriate cases, Quix Chat may remove content, restrict a group, suspend an account, or terminate an account without prior notice. We tell the affected user what we did and why, and how to challenge the decision, as described in Section 9B of our Terms of Use.
 
 ### 7.6 Moderation retention
 
@@ -341,6 +362,8 @@ We use personal data to:
 - authenticate sign-in and account recovery;
 - route you to the correct backend region;
 - deliver messaging, calling, groups, subgroups, Station channels, Global Chat rooms, group polls, forms, booklets, ordering, and attachment features;
+- check the age range of your app store account, to keep Quix Chat to people aged 16 and over and to show no ads to people under 18 (Section 15);
+- show announcements and notices meant for your region (Section 3.3);
 - manage device trust, recovery, and encrypted transfer workflows;
 - provide customer support and respond to legal/privacy requests;
 - detect abuse, spam, fraud, suspicious behavior, and security incidents;
@@ -360,7 +383,23 @@ Depending on your jurisdiction, we rely on one or more of the following legal ba
 - compliance with legal obligations;
 - protection of vital interests, rights, safety, and legal claims where applicable.
 
-For users in the EEA or UK, if and when Quix Chat launches there, we will provide additional region-specific disclosures identifying the specific lawful bases we rely on for each relevant category of processing.
+The table below shows the legal basis we rely on for each purpose under the EU and UK General Data Protection Regulation ("GDPR") and under Brazil's General Data Protection Law ("LGPD").
+
+| Purpose | Main data used | GDPR (EEA and UK) | LGPD (Brazil) |
+| --- | --- | --- | --- |
+| Create and secure your account, sign you in with an email code, and run device trust and recovery | Email address, account and device identifiers, device records | Contract (Art. 6(1)(b)) | Contract (Art. 7, V) |
+| Provide the features you use: messages, calls, groups, subgroups, Stations, polls, forms, booklets, ordering, translation, link previews and notifications | Content (encrypted as described in Section 4), metadata, push tokens | Contract (Art. 6(1)(b)) | Contract (Art. 7, V) |
+| Keep the Services and their users safe: prevent spam, abuse and fraud, limit request rates, filter server-readable text, handle reports, and act against accounts | IP address, logs, reports and evidence, account and device records | Legitimate interests in a safe and secure service (Art. 6(1)(f)) | Legitimate interests (Art. 7, IX); legal obligation where a law requires it (Art. 7, II) |
+| Check your age range with Apple or Google (Section 15) | Age range, kept on your phone | Legitimate interests in keeping Quix Chat to people aged 16 and over and in protecting minors (Art. 6(1)(f)) | Legal obligation under the ECA Digital (Art. 7, II); legitimate interests (Art. 7, IX) |
+| Work out your approximate location from your IP address (Section 3.3) | IP address; country, region and city | Legitimate interests in showing notices meant for your region, applying the privacy and advertising rules of the place you are in, and investigating abuse (Art. 6(1)(f)) | Legitimate interests (Art. 7, IX) |
+| Ask whether a consent message for ads is needed where you are, show it and keep your answer (Google's consent tool, Section 6), even while ads are off | IP address, device data, your consent choices | Legal obligation to ask for and record consent before any ads are shown (Art. 6(1)(c)) | Legitimate interests in having your choices in place before any ads are shown (Art. 7, IX) |
+| Show and measure ads, only if ads are switched on | Advertising identifier, device data, ad interactions | Consent (Art. 6(1)(a)) | Consent (Art. 7, I) |
+| Answer support and privacy requests | Your request and contact details | Legal obligation for privacy requests (Art. 6(1)(c)); legitimate interests for support (Art. 6(1)(f)) | Legal obligation (Art. 7, II); contract (Art. 7, V) |
+| Comply with the law, answer lawful requests from authorities, and establish, exercise or defend legal claims | The data each case needs | Legal obligation (Art. 6(1)(c)); legitimate interests (Art. 6(1)(f)) | Legal obligation (Art. 7, II); regular exercise of rights (Art. 7, VI) |
+| Keep the Services working and improve them | Logs, app version, device type, error data | Legitimate interests (Art. 6(1)(f)) | Legitimate interests (Art. 7, IX) |
+| Protect someone's life or physical safety in an emergency | The data the emergency needs | Vital interests (Art. 6(1)(d)) | Protection of life (Art. 7, VII) |
+
+Where we rely on legitimate interests, you can object (Sections 18B and 18C). Where we rely on consent, you can withdraw it at any time; this does not affect what we did before you withdrew it.
 
 ## 10. Sharing of Personal Data
 
@@ -370,28 +409,41 @@ We may share personal data with:
 - OTP and verification service providers used for authentication;
 - real-time communications vendors used for calling;
 - ad vendors and mediation/measurement partners, if ads are enabled;
-- analytics, diagnostics, crash-reporting, anti-abuse, and fraud-prevention vendors;
+- anti-abuse and fraud-prevention vendors, if we use them;
+- IP-location services (Section 3.3);
 - Google, when you choose to use message translation: your device downloads language packs directly from Google, and the on-device ML Kit software may send Google technical performance data as described in Section 4.10. The text you translate is not shared;
 - law enforcement, regulators, courts, or advisors when required by law or needed to protect rights and safety, including reports of apparent child sexual exploitation to the National Center for Missing & Exploited Children (NCMEC) or other authorities as the law requires;
 - a successor entity in the event of a merger, acquisition, restructuring, financing, or asset transfer, subject to applicable law.
+
+We do not use separate analytics or crash-reporting services. If you agreed to it in your phone's settings, Apple or Google may share crash reports with us.
 
 Quix Chat does not position itself as part of a large cross-service social advertising ecosystem. Compared with Meta-operated WhatsApp, Quix Chat is designed to keep data sharing narrower and product-specific. Compared with Telegram's cloud-chat model, Quix Chat is designed to keep direct message content encrypted before backend storage rather than relying on server-readable cloud chats as the default private-chat model.
 
 Websites you link to: when you include a link in a message, your own device contacts that website to build the preview, as described in Section 4.9. Quix Chat does not share the link or your message with that website, and recipients' devices do not contact it on their behalf.
 
+## 10A. Our Main Service Providers
+
+These providers process personal data for us, under our instructions, to run the Services:
+
+| Provider | What it does for us | Where |
+| --- | --- | --- |
+| Supabase | Our database, sign-in, file storage, real-time message delivery and server functions | European Union (Frankfurt, Germany) |
+| Resend | Sends sign-in codes to your email address | United States |
+| Zoho (Zoho Mail) | Hosts our support@ and privacy@ mailboxes, so it holds the emails you send us | United States |
+| Google (Firebase Cloud Messaging) | Delivers push notifications | United States and other countries |
+| Apple (Apple Push Notification service) | Delivers notifications to iPhones, including incoming calls | United States and other countries |
+| Agora | Carries voice and video calls | Worldwide network |
+| Cloudflare | Runs quixchat.link, the web pages that open group and contact links | Worldwide network |
+| IPinfo (ipinfo.io) | Tells our server the approximate location of an IP address | United States |
+| GitHub (GitHub Pages) | Hosts this Privacy Policy, our Terms of Use and our account deletion page | United States |
+
+Google also provides the translation language packs (Section 4.10), the ads consent tool, which the app asks each time it starts (Section 6), and, only if ads are switched on, the ads. Apple and Google provide the age range used in the age check (Section 15) under their own terms and privacy policies; they are not our service providers for it.
+
 ## 11. International Transfers
 
-Quix Chat uses regional infrastructure and may transfer data across borders where necessary to operate the Services, maintain security, or support users.
+Quix Chat is run by Quixyr LLC in the United States. Our main database and file storage are hosted in the European Union, in Frankfurt, Germany. Some of our service providers (Section 10A) process data in the United States and other countries, and our team may access data from the United States to run and support the Services.
 
-Data may be processed in the United States and in other countries where our providers operate.
-
-For territories with transfer restrictions, we intend to use appropriate safeguards before launch or rollout, such as:
-
-- contractual transfer clauses;
-- regional hosting strategies;
-- vendor data-processing terms;
-- access controls and encryption;
-- internal transfer governance.
+Where the law where you live restricts transfers of personal data to other countries, we rely on the safeguards our providers offer. Most of our main service providers, including Supabase, which hosts our database, include the European Commission's standard contractual clauses in their data processing terms or are certified under the EU-US Data Privacy Framework. We are putting safeguards in place with the remaining providers. You can ask us for more information about these safeguards, including a copy, at privacy@quixyr.com.
 
 ## 12. Retention
 
@@ -405,6 +457,15 @@ We retain data only for as long as reasonably necessary for the purposes describ
 Global Chat room content is not retained on our servers at all, as described in Section 4.3.
 
 Orders placed from a group's menu are deleted from our servers 30 days after they are placed, and booklets are kept while their room exists, as described in Section 4.6.
+
+Other retention periods:
+
+- server logs, which include IP addresses and approximate location: about 7 days;
+- records used to limit how often requests can be made, which can include an IP address: about 5 minutes;
+- daily backups of our database: 7 days;
+- moderation records: as described in Section 7.6;
+- support and privacy requests: up to 2 years after the request is closed;
+- the result of the age check: on your phone only, until you remove the app (Section 15).
 
 When a conversation or message is deleted, for example when you delete a contact, erase a chat's history, or delete a group, the encrypted photos, PDF documents, voice messages, and videos attached to it are queued for deletion from our storage and removed by an automated job. As a backstop, our systems also remove any stored message media that is no longer linked to a message, normally within about 7 days.
 
@@ -421,7 +482,10 @@ Depending on your jurisdiction, you may have the right to:
 - object to or restrict certain processing;
 - withdraw consent where processing is based on consent;
 - appeal a denied privacy request where local law provides that right;
+- ask for a review of a decision made only by automated means, where the law gives you this right (Section 15);
 - lodge a complaint with a regulator.
+
+Sections 18B and 18C describe these rights, and the deadlines we follow, for the EEA, the United Kingdom, Switzerland and Brazil.
 
 Quix Chat already includes product-level features intended to support these rights, including:
 
@@ -441,30 +505,42 @@ Quix Chat is designed to support the practical requirements commonly associated 
 
 - California Consumer Privacy Act, as amended by the CPRA;
 - other U.S. state privacy laws with access, deletion, correction, portability, and appeal concepts;
+- U.S. state laws on age signals from app stores, such as California's Digital Age Assurance Act;
+- the EU General Data Protection Regulation (GDPR) and the EU Digital Services Act;
 - UK GDPR and the UK Data Protection Act framework;
 - Swiss revFADP;
+- Brazil's General Data Protection Law (LGPD) and Digital Statute of Children and Adolescents (ECA Digital);
 - broader international data-minimization, security, and user-rights norms.
 
-For the EEA, Quix Chat is not yet launched. That is deliberate. Before EEA launch, we plan to finalize:
+## 15. Children and Age Checks
 
-- GDPR lawful-basis mapping by processing purpose;
-- Article 27 or equivalent representation, if needed;
-- processor and sub-processor contract review;
-- transfer impact and safeguards review;
-- age-threshold and parental-consent analysis;
-- records of processing, retention mapping, and DSAR operations.
+**You must be at least 16.** Quix Chat is not intended for anyone under 16. When you sign in, you confirm that you are at least 16. If you are 16 or 17 and the law where you live requires a parent's or legal guardian's permission to use a service like Quix Chat, you need that permission.
 
-This Privacy Policy is therefore written to be globally structured and privacy-forward, but EEA availability is deferred until the EEA-specific legal work is complete.
+**How the age check works.** When you sign in, and about once a week while you are signed in, the app asks your app store for the age range of the account signed in on your phone:
 
-## 15. Children
+- on Android, through Google Play's age signals service;
+- on iPhone (iOS 26 or later), through Apple's Declared Age Range feature.
 
-Quix Chat is not intended for user under 16 years old of age.
+Apple asks you first whether to share your age range with Quix Chat, and you can change that choice later in your iPhone's settings. Google may also ask you first. The app receives only an age range, such as "13 to 15" or "18 or over", never your date of birth. Apple or Google may also give no answer, for example if you decline, if your account or phone is not set up for it, or where they do not provide age signals.
 
-For users under the age required to form a binding agreement or to consent to data processing in their jurisdiction, use may be limited or require parent or legal guardian authorization where permitted by law.
+**What happens with the result.**
+
+- 18 or over: nothing changes.
+- No answer: nothing changes, and an earlier result stays in place until Apple or Google gives a new one.
+- 16 or 17: you can use Quix Chat, and the app shows you no ads.
+- Under 16, when you try to sign in: the app does not let you sign in.
+- Under 16, while you are signed in: the app tells you, and you have 7 days to download your data (Settings, Your Data & Privacy, Export my data) or delete your account (Settings, Delete account). After that, the app is blocked on that phone and that phone stops receiving notifications. Your account is not deleted automatically.
+- Under 13: the app is blocked on that phone straight away.
+
+**If the result is wrong.** The result follows the age on your Apple or Google account. If it is wrong, correct it with Apple or Google, then tap "Check again" in the app. You can also write to privacy@quixyr.com to ask about the result, give your point of view or contest it; a person on our team will reply.
+
+**What we keep.** The app keeps on your phone only the result (for example "under 16" or "18 or over"), the time of the last check and, where it applies, the date the 7-day period started. We do not send your age range to our servers, we do not share it, and we do not use it for advertising, analytics or profiling. The result stays on the phone until you remove the app; later checks replace it.
+
+**Why we do this.** To keep Quix Chat to people aged 16 and over, to protect minors, and to meet laws that require apps to use these age signals, such as Brazil's ECA Digital and California's Digital Age Assurance Act.
 
 Certain future features, including unmoderated or publicly accessible chat environments if introduced, may be restricted to users aged 18 or older.
 
-If you believe a child provided personal data in violation of this policy, contact us so we can investigate and take appropriate action.
+If you believe someone under 16 is using Quix Chat, or that a child gave us personal data, contact us at privacy@quixyr.com so we can investigate and take appropriate action.
 
 ## 16. Security
 
@@ -484,7 +560,7 @@ No system can guarantee absolute security. You are responsible for securing your
 
 ## 17. Changes to this Privacy Policy
 
-We may update this Privacy Policy from time to time. If we make material changes, we may notify users through the app, the website, or other reasonable channels. The "Effective date" above will reflect the latest version.
+We may update this Privacy Policy from time to time. If we make material changes, we will tell you in the app and ask you to accept the new version before you continue, and we may also use the website or other reasonable channels. The "Effective date" above will reflect the latest version.
 
 ## 17A. App Platform Requirements and Permissions
 
@@ -506,6 +582,8 @@ To contact us about privacy, data requests, or complaints:
 - Privacy email: privacy@quixyr.com
 - Legal address: 9231 53rd Ave #1A, Elmhurst, NY 11373, USA
 - Support route: support@quixyr.com
+- EEA, United Kingdom and Switzerland: see Section 18B, including our contact points under the EU Digital Services Act
+- Brazil: see Section 18C
 
 If local law gives you the right to complain to a supervisory authority or data protection regulator, you may do so.
 
@@ -529,6 +607,8 @@ You may request deletion of your account and associated data. Upon deletion:
 - certain data may be retained for a limited period in backups, logs, legal records, or security records;
 - retained data may continue to be used where necessary for fraud prevention, abuse prevention, legal compliance, dispute resolution, or defense of legal claims.
 
+**When deletion can wait.** If your account is the subject of a safety report that is still being reviewed, or of an active legal hold, we may delay deleting it until the review or the hold ends, and we will tell you why when you try. After that, safety reports about your account, and reports you made, are kept without a link to your account for the periods described in Section 7.6.
+
 ### Request Process
 
 To submit a data request:
@@ -544,7 +624,7 @@ Account deletion request instructions (including an off-app request route) are p
 
 ### Response Timing
 
-We aim to respond to valid requests within a reasonable timeframe. Where applicable law sets specific deadlines, we will seek to comply with those deadlines.
+We aim to respond to valid requests within one month. Where the law where you live sets a different deadline, we follow it; see Sections 18B and 18C.
 
 ### Limitations
 
@@ -556,20 +636,114 @@ Some requests may be limited where:
 
 Where appropriate, we will explain the basis for any limitation.
 
-## 18B. European Economic Area (EEA) and United Kingdom
+## 18B. European Economic Area (EEA), United Kingdom and Switzerland
 
-If and when Quix Chat becomes available in the EEA or the United Kingdom, additional terms and disclosures will apply to users in those regions.
+This section applies if you are in the EEA, the United Kingdom or Switzerland. It adds to the rest of this Privacy Policy.
 
-For EEA/UK users, Quix Chat will, as applicable:
+### Who is responsible for your data
 
-- identify the relevant data controller and, where required, an EU or UK representative;
-- document specific legal bases for categories of processing under applicable data protection laws;
-- provide additional transparency regarding international data transfers and safeguards;
-- implement DSAR handling procedures aligned with applicable statutory timelines;
-- review and, where required, obtain consent for certain processing activities, including advertising and optional features;
-- apply age-of-consent rules specific to the relevant jurisdiction.
+Quixyr LLC, 9231 53rd Ave #1A, Elmhurst, NY 11373, USA, is the controller of your personal data. Contact: privacy@quixyr.com.
 
-We will update this Privacy Policy and related notices before making the Services available in the EEA or UK.
+Quix Chat is not currently offered in the EEA or the United Kingdom. If we start offering it there, we will add our representatives' details to this section.
+
+We have not appointed a data protection officer, because the law does not require one for a service of our size and nature.
+
+### Purposes and legal bases
+
+Section 9 lists, for each purpose, the legal basis we rely on under the GDPR. You need to give us an email address to create an account; without it we cannot provide the Services. Everything else depends on the features you choose to use.
+
+### Where your data comes from
+
+Most data comes from you, or from your use of the Services. We also receive data from Apple or Google (your age range, Section 15), from IP-location services (Section 3.3) and from other users, for example when they label you as a contact, invite you to a group, or report you.
+
+### Who receives it, and transfers outside your country
+
+Sections 10 and 10A list who receives your data. Section 11 explains where it is processed and the safeguards we use when it leaves the EEA, the United Kingdom or Switzerland. You can ask us for a copy of those safeguards at privacy@quixyr.com.
+
+### How long we keep it
+
+See Section 12, and the periods given in Sections 4.1 to 4.6, 7.6 and 15.
+
+### Automated decisions
+
+- **Age check (Section 15).** If Apple or Google tells the app that you are under 16, the app refuses sign-in or, after 7 days, blocks the app on that phone. This happens automatically, based only on the age range on your Apple or Google account, so that Quix Chat stays limited to people aged 16 and over. You can correct your age with Apple or Google and tap "Check again", and you can write to privacy@quixyr.com to give your point of view and contest the decision; a person on our team will review it.
+- **Text filters (Section 7.2).** Our filters can automatically refuse to save a name or text that breaks our rules. You can choose different text, or write to us if you think the filter got it wrong.
+
+We do not use automated processing to build profiles of you.
+
+### Your rights
+
+You have the right to:
+
+- access your personal data and get a copy (Article 15 GDPR);
+- have inaccurate data corrected (Article 16);
+- have your data deleted (Article 17);
+- restrict how we use it (Article 18);
+- receive the data you gave us in a structured, machine-readable format, and have it sent to another provider where technically feasible (Article 20);
+- **object at any time, for reasons relating to your situation, to processing based on our legitimate interests (Article 21). We will then stop, unless we have compelling legitimate grounds that override your interests, rights and freedoms, or need the data to establish, exercise or defend legal claims;**
+- withdraw your consent at any time, without affecting what we did before you withdrew it;
+- not be subject to a decision based solely on automated processing that significantly affects you, except where the law allows it, and in that case to obtain human review, express your point of view and contest the decision (Article 22).
+
+To use these rights, use the controls in the app (Settings, Your Data & Privacy, Export my data; and Settings, Delete account) or write to privacy@quixyr.com. We reply within one month. For complex or numerous requests we can extend this by up to two more months; if we do, we will tell you why within the first month.
+
+### Complaints
+
+You can complain to the data protection authority in the country where you live or work, or where you think the law was broken. In the EEA, you can find your authority at <https://www.edpb.europa.eu/about-edpb/about-edpb/members_en>. In the United Kingdom, it is the Information Commissioner's Office (<https://ico.org.uk>). In Switzerland, it is the Federal Data Protection and Information Commissioner (<https://www.edoeb.admin.ch>). We would appreciate the chance to answer your concern first, at privacy@quixyr.com, but you do not have to.
+
+### Contact points under the EU Digital Services Act
+
+- **For users (Article 12):** support@quixyr.com. A person reads every message. You can write to us in English.
+- **For authorities** (the authorities of the Member States, the European Commission and the European Board for Digital Services, Article 11): support@quixyr.com. Languages: English.
+
+How to report illegal content, how we moderate, and how to challenge our decisions: Terms of Use, Section 9B.
+
+## 18C. Brazil
+
+This section applies if you are in Brazil. It adds to the rest of this Privacy Policy and reflects Brazil's General Data Protection Law (Lei nº 13.709/2018, "LGPD") and the Digital Statute of Children and Adolescents (Lei nº 15.211/2025, "ECA Digital"). A Portuguese version of this Privacy Policy and of our Terms of Use is available at <https://quixyr-devteam.github.io/quixchat-privacy-policy-and-terms-of-use-pt-br/>.
+
+### Who is responsible for your data
+
+Quixyr LLC, 9231 53rd Ave #1A, Elmhurst, NY 11373, USA, is the controller (controlador) of your personal data.
+
+**Contact for people in Brazil:** privacy@quixyr.com. You can write to us there, in Portuguese or in English, with any question about your personal data and to exercise your rights (see "Your rights" below).
+
+### Legal bases
+
+Section 9 lists, for each purpose, the legal basis we rely on under Article 7 of the LGPD.
+
+### Your rights
+
+Under Article 18 of the LGPD, you can ask us, free of charge:
+
+- to confirm whether we process your personal data;
+- for access to your data;
+- to correct incomplete, inaccurate or out-of-date data;
+- to anonymize, block or delete data that is unnecessary, excessive or processed in breach of the LGPD;
+- to transfer your data to another provider (portability);
+- to delete data processed on the basis of your consent;
+- which public and private entities we share your data with;
+- whether you can refuse consent, and what happens if you do;
+- to revoke your consent.
+
+You can also object to processing based on a legal basis other than consent if it breaches the LGPD, and ask for a review of decisions made solely by automated processing that affect your interests (Article 20), such as the age check in Section 15.
+
+To use these rights, use the controls in the app (Settings, Your Data & Privacy, Export my data; and Settings, Delete account) or write to privacy@quixyr.com. Where we can, we confirm whether we process your data, and give you a simplified overview, straight away; otherwise we send a complete statement within 15 days of your request.
+
+### Complaints
+
+You can petition the National Data Protection Authority (Autoridade Nacional de Proteção de Dados, ANPD) at <https://www.gov.br/anpd>, and consumer protection bodies such as your local Procon or <https://www.consumidor.gov.br>.
+
+### International transfers
+
+Our main database is in the European Union (Frankfurt, Germany), and some of our providers and our team are in the United States and other countries (Sections 10A and 11). We transfer your data only as the LGPD allows (Article 33).
+
+### Children and adolescents
+
+Quix Chat is for people aged 16 and over. We use the age range from your app store (Section 15) to refuse sign-in to anyone under 16, and we show no ads to anyone under 18. We do not profile children or adolescents for advertising.
+
+### Security incidents
+
+If a security incident may cause relevant risk or damage to you, we will tell you and the ANPD, as the law requires.
 
 ## Governing Law/ Terms of use
 
@@ -577,18 +751,18 @@ This Privacy Policy is incorporated into and subject to our Terms of Use. Any di
 
 ## Language
 
-These Terms and the Privacy Policy are provided in English. Translations may be provided for convenience. In the event of any conflict or inconsistency between a translated version and the English version, the English version will prevail to the extent permitted by applicable law.
+These Terms and the Privacy Policy are provided in English. Translations may be provided for convenience. In the event of any conflict or inconsistency between a translated version and the English version, the English version will prevail to the extent permitted by applicable law. If you live in Brazil, the Portuguese version applies to you and prevails over the English version.
 
 <br><br><br>
 // //============================================================
 <br><br><br>
 
 # Quix Chat Terms of Use
-<sub>Version TOU-2026-11-22_v01 r1</sub>
+<sub>Version TOU-2026-12-06_v02 r1</sub>
 
 <br>
-Effective date: November 22, 2026
-Last updated: November 22, 2026
+Effective date: December 6, 2026
+Last updated: December 6, 2026
 
 These Terms of Use ("Terms") govern your access to and use of Quix Chat and related services, software, and features (the "Services").
 
@@ -608,10 +782,12 @@ Contact:
 
 You may use the Services only if:
 
-- you meet the minimum age required by applicable law in your jurisdiction;
-- you have the legal capacity to agree to these Terms;
+- you are at least 16 years old, and at least the minimum age required by applicable law in your jurisdiction;
+- you have the legal capacity to agree to these Terms or, if you are 16 or 17 and the law where you live requires it, your parent or legal guardian has agreed to them;
 - you are not prohibited from using the Services under applicable law;
 - your use does not violate export controls, sanctions, or access restrictions we apply by region.
+
+**Age checks.** We use the age range from your app store account to check that you are old enough, as described in Section 15 of the Privacy Policy. If your app store says that you are under 16, we may refuse sign-in or block the app on your phone, after giving you time to download your data or delete your account. If it says that you are under 13, we block the app straight away.
 
 Certain features may be subject to additional age restrictions, usage conditions, or eligibility requirements based on their nature and risk profile. If Quix Chat introduces unmoderated or publicly accessible chat environments in the future, those features may be restricted to users aged 18 or older.
 
@@ -628,7 +804,7 @@ Quix Chat is a privacy-first messaging platform that may include:
 - voice and video calling;
 - groups, subgroups, and broadcast-style Station channels, including short video posts;
 - on-device translation of messages you receive and of your own text before you send it;
-- ephemeral Global Chat rooms;
+- ephemeral Global Chat rooms, in older versions of the app only (Global Chat is being retired);
 - group polls;
 - forms, booklets (menus and orders of service), and ordering from menus in groups;
 - link-based contact and group joining, and multi-slot contact re-pairing;
@@ -755,9 +931,34 @@ Some features of the Services may allow interaction with other users without pri
 
 We may provide tools to report abuse, block users, mute users, or restrict interactions, but availability and effectiveness may vary by feature, device, region, and product state.
 
+## 9B. Content Moderation, Reporting Illegal Content, and Challenging Our Decisions
+
+**What is not allowed.** Sections 5, 7 and 8 of these Terms and Section 7 of the Privacy Policy describe the content and conduct that are not allowed on Quix Chat.
+
+**How we moderate.**
+
+- Automated filters check names, descriptions, poll texts, booklet texts and other texts our servers can read, and can refuse to save text that breaks our rules (Privacy Policy, Section 7.2).
+- We do not scan encrypted direct messages. People on our moderation team review reports and decide what action to take; we do not suspend or terminate accounts by automated means alone.
+- Depending on what we find, we may remove or disable content, remove or restrict a group, room or Station, limit features, or suspend or terminate an account. We act carefully, objectively and in proportion, with due regard to the rights and legitimate interests of everyone involved, including freedom of expression.
+
+**Report illegal content.** Anyone, including people without a Quix Chat account, can tell us about content they believe is illegal:
+
+- in the app, using the report options for users and groups;
+- by email to support@quixyr.com.
+
+Please include: why you believe the content is illegal; where it is (for example the group or Station name, a link, or the user); your name and email address, unless your report is about child sexual abuse material; and a statement that you believe, in good faith, that the information in your report is accurate and complete. We confirm that we have received your report, review it in a timely, careful and objective way, and tell you what we decided and how you can challenge the decision.
+
+**If we act against your content or account,** we tell you what we did and why, including which rule or law we believe was broken and whether automated means were used, and how you can challenge the decision, unless the law or a risk to someone's safety prevents us from telling you.
+
+**Challenge a decision.** If you disagree with a decision we made about your content or account, or about a report you sent, write to support@quixyr.com within 6 months of the decision and tell us why. A person on our team reviews it and, if we got it wrong, we reverse the decision without delay. You can also go to court.
+
+**Repeated misuse.** After a warning, we may suspend accounts that often share clearly illegal content, and stop processing reports from people who often send clearly unfounded reports.
+
+**Threats to life or safety.** If we become aware of information suggesting that a criminal offence threatening someone's life or safety has happened, is happening or may happen, we tell the competent authorities.
+
 ## 10. Ads, Promotions, and Monetization
 
-Quix Chat may show ads or sponsored placements in selected product surfaces, subject to backend configuration, consent requirements, and applicable law.
+Quix Chat may show ads or sponsored placements in selected product surfaces, subject to backend configuration, consent requirements, and applicable law. We do not show ads to anyone whose app store tells us they are under 18 (Privacy Policy, Section 15).
 
 Quix Chat is designed not to place ads inside the message thread of direct chat and group chat. Ads may, however, appear in selected lists, conversation side-panels, support surfaces, app-open moments, or certain optional flows if enabled.
 
@@ -803,9 +1004,12 @@ We may suspend, restrict, or terminate your access immediately if:
 - you violate these Terms;
 - we reasonably suspect fraud, abuse, illegal activity, or security risk;
 - we are required to do so by law or competent authority;
-- continued access creates harm to users, partners, or Quix Chat.
+- continued access creates harm to users, partners, or Quix Chat;
+- your app store says that you are under 16, as described in Section 2.
 
-You may stop using the Services at any time. If supported in your jurisdiction and current product state, you may also delete your account through available account controls.
+When we restrict or end your access, we tell you why and how you can challenge the decision, as described in Section 9B.
+
+You may stop using the Services at any time. If supported in your jurisdiction and current product state, you may also delete your account through available account controls. Deletion may be delayed while a safety report about your account is being reviewed or a legal hold applies, as described in Section 18A of the Privacy Policy.
 
 Some provisions of these Terms survive termination, including sections relating to intellectual property, disclaimers, limitations of liability, indemnity, disputes, and lawful retention.
 
@@ -833,6 +1037,8 @@ To the maximum extent permitted by law, Quix Chat's aggregate liability for clai
 
 Some jurisdictions do not allow certain liability limits, so some of the above may not apply to you.
 
+Nothing in these Terms limits or excludes liability that cannot be limited or excluded under applicable law, including liability for fraud, for death or personal injury caused by negligence, or for gross negligence or wilful misconduct where the law does not allow it to be limited.
+
 ## 17. Indemnity
 
 To the maximum extent permitted by law, you will defend, indemnify, and hold harmless Quix Chat and its affiliates, officers, employees, contractors, licensors, and service providers from claims, losses, liabilities, damages, judgments, costs, and expenses (including reasonable legal fees) arising from:
@@ -850,15 +1056,19 @@ Any dispute arising out of or relating to these Terms or the Services will be br
 
 If you are a consumer, nothing in these Terms removes rights you have under mandatory consumer-protection law.
 
-## 19. Regional Availability and EEA Position
+**If you live in the EEA, the United Kingdom or Switzerland.** If you are a consumer, you also benefit from the mandatory provisions of the law of the country where you live. You can bring proceedings about these Terms or the Services in the courts of the country where you live, and we can bring proceedings against you only there.
+
+**If you live in Brazil.** Brazilian law applies to the extent it is mandatory, including the Consumer Protection Code (Lei nº 8.078/1990), the Marco Civil da Internet (Lei nº 12.965/2014), the LGPD and the ECA Digital. You can bring proceedings in the courts of your domicile in Brazil. Sections 15 to 17 apply to you only to the extent the Consumer Protection Code allows.
+
+## 19. Regional Availability
 
 Quix Chat may restrict or defer availability in some territories for legal, operational, or product-readiness reasons.
 
-Quix Chat is not yet launched in the EEA. That decision is intentional and reflects ongoing preparation for EEA-specific compliance and operational readiness. If and when Quix Chat launches in the EEA, we expect to update our Privacy Policy, notices, contracts, and service operations as appropriate for that launch.
+Additional rules for the EEA, the United Kingdom, Switzerland and Brazil are in Section 18 of these Terms and in Sections 18B and 18C of the Privacy Policy.
 
 ## 20. Changes to These Terms
 
-We may update these Terms from time to time. If we make material changes, we may notify you in-app, on a website, or through another reasonable method. Your continued use of the Services after the effective date of updated Terms means you accept the updated Terms, to the extent permitted by law.
+We may update these Terms from time to time. If we make material changes, we will tell you in the app and ask you to accept the updated Terms before you continue, and we may also use a website or another reasonable method. If you do not accept the updated Terms, you can stop using the Services and delete your account.
 
 ## 21. Contact
 
@@ -866,8 +1076,8 @@ For legal, support, or Terms-related questions:
 
 - Email: support@quixyr.com
 - Address: 9231 53rd Ave, Elmhurst, NY 11373, USA
-- Support URL: support@quixyr.com
+- Support email: support@quixyr.com
 
 ## Language
 
-These Terms and the Privacy Policy are provided in English. Translations may be provided for convenience. In the event of any conflict or inconsistency between a translated version and the English version, the English version will prevail to the extent permitted by applicable law.
+These Terms and the Privacy Policy are provided in English. Translations may be provided for convenience. In the event of any conflict or inconsistency between a translated version and the English version, the English version will prevail to the extent permitted by applicable law. If you live in Brazil, the Portuguese version applies to you and prevails over the English version.

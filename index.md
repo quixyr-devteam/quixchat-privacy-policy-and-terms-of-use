@@ -1,12 +1,12 @@
 # QUIX CHAT PRIVACY POLICY AND QUIX CHAT TERMS OF USE
 <br><br>
 # Quix Chat Privacy Policy
-<sub>Version PP-2026-12-06_v02 r1</sub>
+<sub>Version PP-2026-12-09_v01 r1</sub>
 
 <br>
-Effective date: December 6, 2026
+Effective date: December 9, 2026
 
-Last updated: December 6, 2026
+Last updated: December 9, 2026
 
 
 This Privacy Policy explains how Quix Chat processes personal data when you use the Quix Chat mobile application, related websites, support channels, and backend services (together, the "Services").
@@ -89,13 +89,14 @@ We may collect:
 - contact re-pairing history and link-based join/invite metadata, such as code expiry and usage limits;
 - security logs, fraud-prevention logs, abuse-prevention logs, operational telemetry, and error diagnostics;
 - your IP address, which every connection to our servers carries, and the version and platform of the app you use.
+- access records: the date and time of each sign-in and of each session renewal, the IP address used, and your account identifier (Section 12, "Access records").
 
 ### 3.3 Information from your device
 
 Depending on your permissions and feature use, Quix Chat may access:
 
 - microphone access for voice messages, video messages, voice calls, and video calls;
-- camera access for video messages, video calls, and avatars;
+- camera access for video messages, video calls, and scanning a contact's QR code;
 - photo library or file-picker access for attachments and avatars. When you attach a PDF, you pick a single file through your device's built-in file picker; Quix Chat receives only the file you select and does not browse or access your other files or device storage;
 - contact access if you choose to sync or use contact-based features;
 - notification permissions;
@@ -396,6 +397,7 @@ The table below shows the legal basis we rely on for each purpose under the EU a
 | Show and measure ads, only if ads are switched on | Advertising identifier, device data, ad interactions | Consent (Art. 6(1)(a)) | Consent (Art. 7, I) |
 | Answer support and privacy requests | Your request and contact details | Legal obligation for privacy requests (Art. 6(1)(c)); legitimate interests for support (Art. 6(1)(f)) | Legal obligation (Art. 7, II); contract (Art. 7, V) |
 | Comply with the law, answer lawful requests from authorities, and establish, exercise or defend legal claims | The data each case needs | Legal obligation (Art. 6(1)(c)); legitimate interests (Art. 6(1)(f)) | Legal obligation (Art. 7, II); regular exercise of rights (Art. 7, VI) |
+| Keep access records: the date, time and IP address of each sign-in and session renewal (Section 12, "Access records") | Account and session identifiers, IP address, date and time, a hash of your email address | Legitimate interests in account security, investigating abuse and answering lawful requests, and in meeting Brazil's record-keeping law for everyone, because an IP address does not reliably show who is in Brazil (Art. 6(1)(f)) | Legal obligation under the Marco Civil da Internet, Law 12.965/2014, Art. 15 (Art. 7, II) |
 | Keep the Services working and improve them | Logs, app version, device type, error data | Legitimate interests (Art. 6(1)(f)) | Legitimate interests (Art. 7, IX) |
 | Protect someone's life or physical safety in an emergency | The data the emergency needs | Vital interests (Art. 6(1)(d)) | Protection of life (Art. 7, VII) |
 
@@ -461,6 +463,7 @@ Orders placed from a group's menu are deleted from our servers 30 days after the
 Other retention periods:
 
 - server logs, which include IP addresses and approximate location: about 7 days;
+- access records: 6 months (see "Access records" below);
 - records used to limit how often requests can be made, which can include an IP address: about 5 minutes;
 - daily backups of our database: 7 days;
 - moderation records: as described in Section 7.6;
@@ -470,6 +473,8 @@ Other retention periods:
 When a conversation or message is deleted, for example when you delete a contact, erase a chat's history, or delete a group, the encrypted photos, PDF documents, voice messages, and videos attached to it are queued for deletion from our storage and removed by an automated job. As a backstop, our systems also remove any stored message media that is no longer linked to a message, normally within about 7 days.
 
 When you delete your account, we will delete or de-identify data according to our retention rules and legal obligations. Some data may persist longer in logs, backups, legal records, or records needed to defend legal claims or prevent abuse.
+
+**Access records.** Brazilian law (Marco Civil da Internet, Law 12.965/2014, Article 15) requires apps to keep, for 6 months, a record of when they were used and from which IP address. We meet it by recording, for every account, the date and time (in UTC) and the IP address of each sign-in and of each session renewal, which the app does regularly while it is in use. We also keep a hash of the account's email address (a code computed from it), so that the records can still be found after the account is deleted. We keep these records for everyone, because an IP address does not reliably show who is in Brazil. They are kept confidential, separate from our other data and readable only by our team, and we do not use them for advertising or profiling. We disclose them only when the law requires it; under Brazilian law, only by court order. They are deleted automatically about a week after they turn 6 months old; deleting your account does not delete them sooner. We keep someone's records longer only while an authority's request to preserve them (Marco Civil, Article 15, §2) or a legal hold applies.
 
 ## 13. Your Rights
 
@@ -604,7 +609,7 @@ You may update certain account information directly within the app. If you need 
 You may request deletion of your account and associated data. Upon deletion:
 
 - active account data will be removed or de-identified in accordance with our retention rules;
-- certain data may be retained for a limited period in backups, logs, legal records, or security records;
+- certain data may be retained for a limited period in backups, logs, legal records, or security records, including the access records described in Section 12, which are kept for 6 months;
 - retained data may continue to be used where necessary for fraud prevention, abuse prevention, legal compliance, dispute resolution, or defense of legal claims.
 
 **When deletion can wait.** If your account is the subject of a safety report that is still being reviewed, or of an active legal hold, we may delay deleting it until the review or the hold ends, and we will tell you why when you try. After that, safety reports about your account, and reports you made, are kept without a link to your account for the periods described in Section 7.6.
@@ -711,6 +716,10 @@ Quixyr LLC, 9231 53rd Ave #1A, Elmhurst, NY 11373, USA, is the controller (contr
 
 Section 9 lists, for each purpose, the legal basis we rely on under Article 7 of the LGPD.
 
+### Access records (Marco Civil da Internet)
+
+As Article 15 of the Marco Civil da Internet (Law 12.965/2014) requires, we keep records of access to the app (the date, time and IP address of each sign-in and session renewal) for 6 months, confidentially, and we hand them over only on a court order (Article 10, §1). Section 12, "Access records", has the details.
+
 ### Your rights
 
 Under Article 18 of the LGPD, you can ask us, free of charge:
@@ -758,11 +767,11 @@ These Terms and the Privacy Policy are provided in English. Translations may be 
 <br><br><br>
 
 # Quix Chat Terms of Use
-<sub>Version TOU-2026-12-06_v02 r1</sub>
+<sub>Version TOU-2026-12-09_v01 r1</sub>
 
 <br>
-Effective date: December 6, 2026
-Last updated: December 6, 2026
+Effective date: December 9, 2026
+Last updated: December 9, 2026
 
 These Terms of Use ("Terms") govern your access to and use of Quix Chat and related services, software, and features (the "Services").
 

@@ -1,7 +1,7 @@
 # QUIX CHAT PRIVACY POLICY AND QUIX CHAT TERMS OF USE
 <br><br>
 # Quix Chat Privacy Policy
-<sub>Version PP-2026-12-12_v01 r1</sub>
+<sub>Version PP-2026-12-12_v02 r1</sub>
 
 <br>
 Effective date: December 12, 2026
@@ -21,7 +21,7 @@ If you have questions about this Privacy Policy, contact:
 - Trade name: Quix Chat / QuixChat
 - Email: support@quixyr.com
 - Privacy and data protection: privacy@quixyr.com
-- Address: 9231 53rd Ave #1A, Elmhurst, NY 11373, USA
+- Address: 244 Fifth Avenue, Suite G226, New York, NY 10001, USA
 - EEA, United Kingdom and Switzerland: see also Section 18B
 
 ## 1. Scope
@@ -596,7 +596,7 @@ You may also review platform-specific privacy disclosures provided by Apple or G
 To contact us about privacy, data requests, or complaints:
 
 - Privacy email: privacy@quixyr.com
-- Legal address: 9231 53rd Ave #1A, Elmhurst, NY 11373, USA
+- Legal address: 244 Fifth Avenue, Suite G226, New York, NY 10001, USA
 - Support route: support@quixyr.com
 - EEA, United Kingdom and Switzerland: see Section 18B, including our contact points under the EU Digital Services Act
 - Brazil: see Section 18C
@@ -658,7 +658,7 @@ This section applies if you are in the EEA, the United Kingdom or Switzerland. I
 
 ### Who is responsible for your data
 
-Quixyr LLC, 9231 53rd Ave #1A, Elmhurst, NY 11373, USA, is the controller of your personal data. Contact: privacy@quixyr.com.
+Quixyr LLC, 244 Fifth Avenue, Suite G226, New York, NY 10001, USA, is the controller of your personal data. Contact: privacy@quixyr.com.
 
 Quix Chat is not currently offered in the EEA or the United Kingdom. If we start offering it there, we will add our representatives' details to this section.
 
@@ -719,7 +719,7 @@ This section applies if you are in Brazil. It adds to the rest of this Privacy P
 
 ### Who is responsible for your data
 
-Quixyr LLC, 9231 53rd Ave #1A, Elmhurst, NY 11373, USA, is the controller (controlador) of your personal data.
+Quixyr LLC, 244 Fifth Avenue, Suite G226, New York, NY 10001, USA, is the controller (controlador) of your personal data.
 
 **Contact for people in Brazil:** privacy@quixyr.com. You can write to us there, in Portuguese or in English, with any question about your personal data and to exercise your rights (see "Your rights" below).
 
@@ -785,7 +785,7 @@ These Terms and the Privacy Policy are provided in English. Translations may be 
 <br><br><br>
 
 # Quix Chat Terms of Use
-<sub>Version TOU-2026-12-12_v01 r1</sub>
+<sub>Version TOU-2026-12-12_v02 r1</sub>
 
 <br>
 Effective date: December 12, 2026
@@ -803,7 +803,7 @@ Contact:
 
 - Legal entity: Quixyr LLC
 - Email: admin@quixyr.com
-- Address: 9231 53rd Ave, Elmhurst, NY 11373, USA
+- Address: 244 Fifth Avenue, Suite G226, New York, NY 10001, USA
 
 ## 2. Eligibility
 
@@ -1102,7 +1102,7 @@ We may update these Terms from time to time. If we make material changes, we wil
 For legal, support, or Terms-related questions:
 
 - Email: support@quixyr.com
-- Address: 9231 53rd Ave, Elmhurst, NY 11373, USA
+- Address: 244 Fifth Avenue, Suite G226, New York, NY 10001, USA
 - Support email: support@quixyr.com
 
 ## Language

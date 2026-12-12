@@ -1,12 +1,12 @@
 # QUIX CHAT PRIVACY POLICY AND QUIX CHAT TERMS OF USE
 <br><br>
 # Quix Chat Privacy Policy
-<sub>Version PP-2026-12-09_v01 r1</sub>
+<sub>Version PP-2026-12-12_v01 r1</sub>
 
 <br>
-Effective date: December 9, 2026
+Effective date: December 12, 2026
 
-Last updated: December 9, 2026
+Last updated: December 12, 2026
 
 
 This Privacy Policy explains how Quix Chat processes personal data when you use the Quix Chat mobile application, related websites, support channels, and backend services (together, the "Services").
@@ -90,13 +90,14 @@ We may collect:
 - security logs, fraud-prevention logs, abuse-prevention logs, operational telemetry, and error diagnostics;
 - your IP address, which every connection to our servers carries, and the version and platform of the app you use.
 - access records: the date and time of each sign-in and of each session renewal, the IP address used, and your account identifier (Section 12, "Access records").
+- in Brazil, on Android: a record of each answer you give to the app's question about personalized ads, with its date and time, the version and language of the question, and the app version (Section 6).
 
 ### 3.3 Information from your device
 
 Depending on your permissions and feature use, Quix Chat may access:
 
 - microphone access for voice messages, video messages, voice calls, and video calls;
-- camera access for video messages, video calls, and scanning a contact's QR code;
+- camera access for video messages, video calls, and scanning a contact's or group's QR code;
 - photo library or file-picker access for attachments and avatars. When you attach a PDF, you pick a single file through your device's built-in file picker; Quix Chat receives only the file you select and does not browse or access your other files or device storage;
 - contact access if you choose to sync or use contact-based features;
 - notification permissions;
@@ -106,7 +107,7 @@ Quix Chat asks for device permissions through the operating system. If you deny 
 
 **Approximate location from your IP address.**
 
-- When the app loads its settings from our servers (when it starts, and from time to time), our server asks IPinfo (ipinfo.io) for the approximate location of the IP address the request came from: country, region and city. If that service cannot be reached, we use the region set on your phone instead. We use this to show announcements and notices meant for your region, to apply the privacy and advertising rules of the place you are in (for example, which privacy choices the app offers you, and that no ads are shown in Brazil for now), and to help us investigate abuse. Our server sends the country and region back to the app, which keeps them on your phone with its other settings; the city is used only on our server, to target announcements. Our server logs record the country and region together with your account ID and app version, but not the city; server logs are kept for about 7 days.
+- When the app loads its settings from our servers (when it starts, and from time to time), our server asks IPinfo (ipinfo.io) for the approximate location of the IP address the request came from: country, region and city. If that service cannot be reached, we use the region set on your phone instead. We use this to show announcements and notices meant for your region, to apply the privacy and advertising rules of the place you are in (for example, which privacy choices the app offers you, and whether ads in Brazil may be personalized), and to help us investigate abuse. Our server sends the country and region back to the app, which keeps them on your phone with its other settings; the city is used only on our server, to target announcements. Our server logs record the country and region together with your account ID and app version, but not the city; server logs are kept for about 7 days.
 - App versions released before December 2026 also ask ipwho.is for the country and region of your IP address, to decide which privacy choices apply to you. The result is kept on the phone. Updating the app stops this: newer versions use the country and region our server sends instead.
 
 ### 3.4 Information from others
@@ -249,7 +250,6 @@ Potential placements include:
 - first-card native ads in certain list surfaces, such as chats, contacts, and groups lists;
 - selected scrolled list positions within those lists;
 - native ad placements within a group or Station conversation's side panels (such as a member list or rooms list), separate from the message thread itself;
-- app-open ads;
 - interstitial ads tied to certain optional account actions;
 - rewarded ads tied to optional flows, such as unlocking certain message, contact, or device-management actions;
 - small banner placements on certain voice/video-call screens.
@@ -266,7 +266,16 @@ If advertising is disabled globally in the backend, no individual placement shou
 
 Depending on your region, device platform, and consent choices, Quix Chat may request or honor advertising preferences, including whether ads may be personalized.
 
-**Consent.** Where the law requires consent for ads, for example in the EEA, the United Kingdom, Switzerland and Brazil, we will ask for it before any ads are shown, and you will be able to change your choice at any time in the app's settings. In the EEA, the United Kingdom and Switzerland the app asks through Google's consent form. Google's form has no version for Brazil, so the app shows no ads in Brazil until it can ask you itself.
+**Your choices about ads.** Where the law requires your consent for ads, we ask for it before those ads are shown, and you can change your choice at any time:
+
+- **EEA, United Kingdom and Switzerland:** the app asks through Google's consent form. You can change your choice in the app's settings.
+- **Brazil:** ads are personalized only if you agree.
+  - On iPhone, your answer to Apple's permission to track (App Tracking Transparency) is that choice. You can change it at any time in your iPhone's Settings (Privacy & Security, Tracking).
+  - On Android, the app asks you itself. You can change your answer at any time in the app (Settings, Your Data & Privacy, Personalized ads). The app sends each answer to our servers, linked to your account, with its date and time, the version and language of the question, and the app version, so that we can show what you chose and when (Section 12 says how long we keep it).
+
+  If you do not agree, or have not answered yet, you still see ads, but they are not personalized: Google chooses them from the context, such as the app and your approximate location, and not from your interests or your activity elsewhere. These non-personalized ads rest on our legitimate interest in funding a free service with ads (Sections 9 and 18C). Even for them, Google uses your IP address and identifiers on your phone, such as the advertising identifier where your phone makes it available, to limit how often you see the same ad, to count ads and to prevent fraud and abuse.
+
+On Android you can also reset or delete your phone's advertising ID at any time in its settings.
 
 **No ads for minors.** If Apple or Google tells the app that you are under 18, the app shows you no ads at all (Section 15).
 
@@ -379,7 +388,7 @@ We do not need to place ads inside direct message threads in order to monetize t
 Depending on your jurisdiction, we rely on one or more of the following legal bases:
 
 - performance of a contract, when processing is necessary to provide the Services you request;
-- legitimate interests, including security, abuse prevention, operations, product improvement, and feature integrity;
+- legitimate interests, including security, abuse prevention, operations, product improvement, feature integrity and, in Brazil, showing non-personalized ads;
 - consent, where required for particular permissions, advertising, or privacy-choice flows;
 - compliance with legal obligations;
 - protection of vital interests, rights, safety, and legal claims where applicable.
@@ -393,8 +402,9 @@ The table below shows the legal basis we rely on for each purpose under the EU a
 | Keep the Services and their users safe: prevent spam, abuse and fraud, limit request rates, filter server-readable text, handle reports, and act against accounts | IP address, logs, reports and evidence, account and device records | Legitimate interests in a safe and secure service (Art. 6(1)(f)) | Legitimate interests (Art. 7, IX); legal obligation where a law requires it (Art. 7, II) |
 | Check your age range with Apple or Google (Section 15) | Age range, kept on your phone | Legitimate interests in keeping Quix Chat to people aged 16 and over and in protecting minors (Art. 6(1)(f)) | Legal obligation under the ECA Digital (Art. 7, II); legitimate interests (Art. 7, IX) |
 | Work out your approximate location from your IP address (Section 3.3) | IP address; country, region and city | Legitimate interests in showing notices meant for your region, applying the privacy and advertising rules of the place you are in, and investigating abuse (Art. 6(1)(f)) | Legitimate interests (Art. 7, IX) |
-| Ask whether a consent message for ads is needed where you are, show it and keep your answer (Google's consent tool, Section 6), even while ads are off | IP address, device data, your consent choices | Legal obligation to ask for and record consent before any ads are shown (Art. 6(1)(c)) | Legitimate interests in having your choices in place before any ads are shown (Art. 7, IX) |
-| Show and measure ads, only if ads are switched on | Advertising identifier, device data, ad interactions | Consent (Art. 6(1)(a)) | Consent (Art. 7, I) |
+| Ask for your choices about ads and keep your answers: Google's consent tool, which checks whether a consent message is needed where you are and shows it, even while ads are off; and, in Brazil on Android once ads are on, the app's own question about personalized ads (Section 6) | IP address, device data, your consent choices; for the app's own question, a record of each answer (date and time, version and language of the question, app version) | Legal obligation to ask for and record consent before any ads are shown (Art. 6(1)(c)) | Legitimate interests in having your choices in place before any ads are shown (Art. 7, IX); for the record of each answer, legal obligation, because we must be able to prove consent (Art. 7, II, and Art. 8, §2) |
+| Show and measure personalized ads (based on your interests), only if ads are switched on | Advertising identifier, device data, ad interactions | Consent (Art. 6(1)(a)) | Consent (Art. 7, I): on iPhone, Apple's permission to track; on Android, the app's question (Section 6) |
+| Show and measure non-personalized ads (chosen from the context), only if ads are switched on, including limiting repeats, counting ads and preventing fraud | IP address and approximate location, device data, advertising identifier where available, ad interactions | Consent (Art. 6(1)(a)), through Google's consent form | Legitimate interests in funding a free service with ads (Art. 7, IX, and Art. 10, I) |
 | Answer support and privacy requests | Your request and contact details | Legal obligation for privacy requests (Art. 6(1)(c)); legitimate interests for support (Art. 6(1)(f)) | Legal obligation (Art. 7, II); contract (Art. 7, V) |
 | Comply with the law, answer lawful requests from authorities, and establish, exercise or defend legal claims | The data each case needs | Legal obligation (Art. 6(1)(c)); legitimate interests (Art. 6(1)(f)) | Legal obligation (Art. 7, II); regular exercise of rights (Art. 7, VI) |
 | Keep access records: the date, time and IP address of each sign-in and session renewal (Section 12, "Access records") | Account and session identifiers, IP address, date and time, a hash of your email address | Legitimate interests in account security, investigating abuse and answering lawful requests, and in meeting Brazil's record-keeping law for everyone, because an IP address does not reliably show who is in Brazil (Art. 6(1)(f)) | Legal obligation under the Marco Civil da Internet, Law 12.965/2014, Art. 15 (Art. 7, II) |
@@ -464,6 +474,7 @@ Other retention periods:
 
 - server logs, which include IP addresses and approximate location: about 7 days;
 - access records: 6 months (see "Access records" below);
+- records of your answers to the app's question about personalized ads (Brazil, Android): while your account exists; they are deleted with it;
 - records used to limit how often requests can be made, which can include an IP address: about 5 minutes;
 - daily backups of our database: 7 days;
 - moderation records: as described in Section 7.6;
@@ -716,6 +727,13 @@ Quixyr LLC, 9231 53rd Ave #1A, Elmhurst, NY 11373, USA, is the controller (contr
 
 Section 9 lists, for each purpose, the legal basis we rely on under Article 7 of the LGPD.
 
+### Advertising
+
+If ads are switched on in Brazil (Section 6):
+
+- **Personalized ads only with your consent** (Art. 7, I). On iPhone, that is your answer to Apple's permission to track; on Android, your answer to the app's own question. You can withdraw it at any time, as easily as you gave it, in your iPhone's Settings or in the app's settings. You then see non-personalized ads. On Android, we keep a record of each answer, linked to your account, so that we can prove your consent (Art. 8, §2); it is deleted with your account (Section 12).
+- **Otherwise, non-personalized ads.** For these we rely on our legitimate interest in funding a free service with ads (Art. 7, IX, and Art. 10, I). We have weighed it against your rights and expectations: the ads are chosen from the context, not from a profile of you; Google uses your data to show and count them, limit repeats and prevent fraud, not to personalize ads; we never use the content of your messages, calls or files; and people whose app store tells us they are under 18 see no ads at all. You can ask us for a summary of this assessment at privacy@quixyr.com.
+
 ### Access records (Marco Civil da Internet)
 
 As Article 15 of the Marco Civil da Internet (Law 12.965/2014) requires, we keep records of access to the app (the date, time and IP address of each sign-in and session renewal) for 6 months, confidentially, and we hand them over only on a court order (Article 10, §1). Section 12, "Access records", has the details.
@@ -767,11 +785,11 @@ These Terms and the Privacy Policy are provided in English. Translations may be 
 <br><br><br>
 
 # Quix Chat Terms of Use
-<sub>Version TOU-2026-12-09_v01 r1</sub>
+<sub>Version TOU-2026-12-12_v01 r1</sub>
 
 <br>
-Effective date: December 9, 2026
-Last updated: December 9, 2026
+Effective date: December 12, 2026
+Last updated: December 12, 2026
 
 These Terms of Use ("Terms") govern your access to and use of Quix Chat and related services, software, and features (the "Services").
 
@@ -969,7 +987,7 @@ Please include: why you believe the content is illegal; where it is (for example
 
 Quix Chat may show ads or sponsored placements in selected product surfaces, subject to backend configuration, consent requirements, and applicable law. We do not show ads to anyone whose app store tells us they are under 18 (Privacy Policy, Section 15).
 
-Quix Chat is designed not to place ads inside the message thread of direct chat and group chat. Ads may, however, appear in selected lists, conversation side-panels, support surfaces, app-open moments, or certain optional flows if enabled.
+Quix Chat is designed not to place ads inside the message thread of direct chat and group chat. Ads may, however, appear in selected lists, conversation side-panels, support surfaces, or certain optional flows if enabled.
 
 If Quix Chat uses rewarded ads for optional actions:
 
